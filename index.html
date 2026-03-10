@@ -3,27 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Disaster Alert System</title>
+    <title>Disaster Alert & Research Locator System</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #007BFF; padding: 10px; color: white; }
+        nav { display: flex; justify-content: space-around; padding: 10px 0; }
+        nav a { color: white; text-decoration: none; }
+        main { padding: 20px; }
+        footer { background: #007BFF; color: white; text-align: center; padding: 10px; position: relative; bottom: 0; width: 100%; }
+        .button { background: #28A745; color: white; border: none; padding: 10px 20px; cursor: pointer; }
+        .button:hover { background: #218838; }
+    </style>
 </head>
 <body>
     <header>
-        <h1>Welcome to the Disaster Alert System</h1>
+        <h1>Disaster Alert & Research Locator System</h1>
+        <nav>
+            <a href="#alerts">Disaster Alerts</a>
+            <a href="#locator">Research Center Locator</a>
+            <a href="#shelters">Emergency Shelters</a>
+            <a href="#war-alerts">War Alerts</a>
+            <a href="#contacts">Emergency Contacts</a>
+        </nav>
     </header>
     <main>
-        <section>
-            <h2>Alert Information</h2>
-            <p>Stay tuned for alerts about possible natural disasters in your area.</p>
+        <section id="alerts">
+            <h2>Disaster Alerts</h2>
+            <p>Stay updated with the latest disaster alerts!</p>
         </section>
-        <section>
-            <h2>Subscribe for Alerts</h2>
-            <form>
-                <input type="email" placeholder="Enter your email" required>
-                <button type="submit">Subscribe</button>
-            </form>
+        <section id="locator">
+            <h2>Research Center Locator</h2>
+            <p>Find the nearest research center.</p>
+            <button class="button">Locate Center</button>
+        </section>
+        <section id="shelters">
+            <h2>Emergency Shelters</h2>
+            <p>View available emergency shelters.</p>
+            <button class="button">View Shelters</button>
+        </section>
+        <section id="war-alerts">
+            <h2>War Alerts</h2>
+            <p>Receive updates on current war alerts.</p>
+        </section>
+        <section id="contacts">
+            <h2>Emergency Contacts</h2>
+            <p>Important contacts in case of an emergency.</p>
         </section>
     </main>
     <footer>
-        <p>&copy; 2026 Disaster Alert System</p>
+        <p>&copy; 2026 Disaster Alert & Research Locator System</p>
     </footer>
+    <script>
+        // JavaScript functionality can be added here
+        console.log('Script loaded');
+    </script>
 </body>
 </html>
